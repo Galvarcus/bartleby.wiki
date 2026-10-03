@@ -26,7 +26,7 @@ default, so set only the ones you want to change.
 | `g:bartleby_focus_margin_bottom` | `-1` | Bottom margin. `-1` centers the column |
 | `g:bartleby_focus_linenr` | `0` | Show line numbers in Focus |
 | `g:bartleby_focus_bg` | `'black'` | Color of the dimmed area |
-| `g:bartleby_focus_fullscreen` | `0` | In the GUI, show Focus in fullscreen.[^fullscreen] |
+| `g:bartleby_focus_fullscreen` | `0` | In the GUI, show Focus in fullscreen.<sup>[1](#footnotes)</sup> |
 | `g:bartleby_focus_guifont` | `''` | In the GUI, the font for Focus, for example `'DejaVu Sans Mono 14'`. Empty keeps the current font |
 
 **Spotlight**
@@ -96,6 +96,13 @@ default, so set only the ones you want to change.
 | `g:bartleby_lexicon_cache_max_entries` | `1000` | Results kept in the disk cache. `0` turns the disk cache off |
 | `g:bartleby_lexicon_timeout` | `10` | Seconds to wait for Merriam-Webster |
 | `g:bartleby_lexicon_base_url` | `'https://www.dictionaryapi.com/api/v3/references'` | API address. Change it only for a proxy or a test server |
+
+### Footnotes
+
+1. MacVim uses its `'fullscreen'` option. The GTK and
+   Windows GUIs use the `s` flag in `'guioptions'`. Other GUIs have no
+   fullscreen mode. When Focus ends, also by `:q` in the Focus window,
+   Bartleby restores the previous font and window state.
 
 ---
 
