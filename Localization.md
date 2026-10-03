@@ -7,3 +7,7 @@ added on its own, when it is needed.
 
 Bartleby's own messages, titles, and key help can also be translated.
 That is a separate process, described in the section on messages.
+
+---
+
+[How Bartleby chooses the language →](/Galvarcus/bartleby/wiki/Localization-How-Bartleby-chooses-the-language)

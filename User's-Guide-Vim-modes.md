@@ -15,4 +15,4 @@ the backslash key, `\`.
 
 ---
 
-[Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [New scrive →](/Galvarcus/bartleby/wiki/User%27s-Guide-New-scrive)
+[← Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [New scrive →](/Galvarcus/bartleby/wiki/User%27s-Guide-New-scrive)

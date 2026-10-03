@@ -8,3 +8,7 @@ reference, see [README.md](/Galvarcus/bartleby/wiki/Bartleby).
 Bartleby keeps your work in ordinary text files. You can open your
 chapters in any editor, back them up with any tool, and stop using
 Bartleby without losing anything.
+
+---
+
+[Vim modes →](/Galvarcus/bartleby/wiki/User%27s-Guide-Vim-modes)

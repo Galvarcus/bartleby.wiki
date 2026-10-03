@@ -2,7 +2,7 @@
 
 <p><a href="/Galvarcus/bartleby/wiki">Home</a></p>
 
-<details>
+<details open>
 <summary><a href="/Galvarcus/bartleby/wiki/Bartleby">Bartleby</a></summary>
 <ul>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Introduction">Introduction</a></li>
@@ -32,7 +32,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><a href="/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide">Bartleby User&#x27;s Guide</a></summary>
 <ul>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Vim-modes">Vim modes</a></li>
@@ -60,7 +60,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><a href="/Galvarcus/bartleby/wiki/Localization">Localization</a></summary>
 <ul>
 <li><a href="/Galvarcus/bartleby/wiki/Localization-How-Bartleby-chooses-the-language">How Bartleby chooses the language</a></li>
@@ -69,7 +69,7 @@
 <li><a href="/Galvarcus/bartleby/wiki/Localization-The-tagger">The tagger</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Localization-The-dictionary-and-thesaurus">The dictionary and thesaurus</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Localization-Tests">Tests</a></li>
-<li><details><summary><a href="/Galvarcus/bartleby/wiki/Localization-Messages">Messages</a></summary>
+<li><details open><summary><a href="/Galvarcus/bartleby/wiki/Localization-Messages">Messages</a></summary>
 <ul>
 <li><a href="/Galvarcus/bartleby/wiki/Localization-Messages#rules-for-code">Rules for code</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Localization-Messages#add-a-translation">Add a translation</a></li>

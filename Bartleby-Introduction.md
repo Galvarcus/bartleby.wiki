@@ -14,4 +14,4 @@ these files with any editor.
 
 ---
 
-[Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Requirements →](/Galvarcus/bartleby/wiki/Bartleby-Requirements)
+[← Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Requirements →](/Galvarcus/bartleby/wiki/Bartleby-Requirements)

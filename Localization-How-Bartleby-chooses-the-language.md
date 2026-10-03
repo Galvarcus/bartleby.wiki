@@ -13,4 +13,4 @@ reads it.
 
 ---
 
-[Localization](/Galvarcus/bartleby/wiki/Localization) · [What a language file controls →](/Galvarcus/bartleby/wiki/Localization-What-a-language-file-controls)
+[← Localization](/Galvarcus/bartleby/wiki/Localization) · [What a language file controls →](/Galvarcus/bartleby/wiki/Localization-What-a-language-file-controls)
