@@ -16,4 +16,4 @@ of log files to keep.
 
 ---
 
-[← Configuration](/Galvarcus/bartleby/wiki/Bartleby-Configuration) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [License →](/Galvarcus/bartleby/wiki/Bartleby-License)
+[← Configuration](/Galvarcus/bartleby/wiki/Bartleby-Configuration) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Known Issues →](/Galvarcus/bartleby/wiki/Bartleby-Known-Issues)

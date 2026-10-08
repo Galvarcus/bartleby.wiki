@@ -5,4 +5,4 @@ GNU GPL 3.0. See [LICENSE](https://github.com/Galvarcus/bartleby/blob/main/LICEN
 
 ---
 
-[← Logging](/Galvarcus/bartleby/wiki/Bartleby-Logging) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby)
+[← Known Issues](/Galvarcus/bartleby/wiki/Bartleby-Known-Issues) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby)

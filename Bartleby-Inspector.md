@@ -9,7 +9,7 @@ Synopsis. It follows the document in the editor window.
 | --- | --- |
 | `e` on Label or Status | Pick a value |
 | `e` on Target or Keywords | Type a value |
-| `e` on Synopsis | Edit the synopsis. `<CR>` adds a line. `<C-s>` saves |
+| `e` on Synopsis | Edit the synopsis. `<CR>` adds a line. `<C-s>` saves, or `<Tab>` to the Save button |
 
 ---
 

@@ -14,6 +14,15 @@ current text.
 **Search** - `/` in the Binder or `:BartlebySearch` searches the
 scrive and puts the results in the quickfix list.
 
+**Backup and recovery** - each save of the Binder keeps the version
+before it as `project.json.bak`. A `project.json` that cannot be read
+does not open, and is never saved over. `:BartlebyRecover` adds the
+documents on disk that the Binder does not list to a folder named
+Recovered. `:BartlebyRecover <name>` rebuilds the Binder of a scrive
+that does not open, after a confirmation. It keeps the damaged file as
+`project.json.damaged`, starts from the backup when that loads, and
+recovers every other document.
+
 ---
 
 [← Palette and menu](/Galvarcus/bartleby/wiki/Bartleby-Palette-and-menu) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Auto-save →](/Galvarcus/bartleby/wiki/Bartleby-Auto-save)

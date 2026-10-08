@@ -28,6 +28,7 @@
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Mappings">Mappings</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Configuration">Configuration</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Logging">Logging</a></li>
+<li><a href="/Galvarcus/bartleby/wiki/Bartleby-Known-Issues">Known Issues</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-License">License</a></li>
 </ul>
 </details>
