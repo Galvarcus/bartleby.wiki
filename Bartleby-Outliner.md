@@ -16,4 +16,4 @@ Status, Words, Target, and Keywords. Rows are indented like the tree.
 
 ---
 
-[← Corkboard](/Galvarcus/bartleby/wiki/Bartleby-Corkboard) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Inspector →](/Galvarcus/bartleby/wiki/Bartleby-Inspector)
+[← Corkboard](/Galvarcus/bartleby/wiki/Bartleby-Corkboard) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Scrivenings →](/Galvarcus/bartleby/wiki/Bartleby-Scrivenings)

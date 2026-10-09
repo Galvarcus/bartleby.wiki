@@ -25,6 +25,7 @@ label color after its title. Long titles wrap.
 | `gS` | View or restore snapshots |
 | `gc` | Open the Corkboard for the folder |
 | `go` | Open the Outliner for the folder |
+| `v` | Open a Scrivening of the folder, or of the folder of the document |
 | `/` | Search the scrive |
 | `?` | Show this key list |
 | `q` | Close the Binder |

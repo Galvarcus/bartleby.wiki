@@ -13,4 +13,4 @@ Synopsis. It follows the document in the editor window.
 
 ---
 
-[← Outliner](/Galvarcus/bartleby/wiki/Bartleby-Outliner) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Scrive list →](/Galvarcus/bartleby/wiki/Bartleby-Scrive-list)
+[← Scrivenings](/Galvarcus/bartleby/wiki/Bartleby-Scrivenings) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Scrive list →](/Galvarcus/bartleby/wiki/Bartleby-Scrive-list)

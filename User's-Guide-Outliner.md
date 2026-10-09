@@ -19,4 +19,4 @@ book. To change the order, use the Binder or the Corkboard.
 
 ---
 
-[← Corkboard](/Galvarcus/bartleby/wiki/User%27s-Guide-Corkboard) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Screenplays →](/Galvarcus/bartleby/wiki/User%27s-Guide-Screenplays)
+[← Corkboard](/Galvarcus/bartleby/wiki/User%27s-Guide-Corkboard) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Scrivenings →](/Galvarcus/bartleby/wiki/User%27s-Guide-Scrivenings)
