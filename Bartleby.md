@@ -4,6 +4,7 @@
 A structured writing environment for Vim. It provides a binder, a
 corkboard, an outliner, and a compile pipeline for long-form prose and
 screenplays.
+_"When you prefer not to be wrong, but write."_
 
 <!-- vimdoc-ignore-start -->
 
@@ -15,6 +16,8 @@ main:
 
 Development:
 [![CI](https://github.com/Galvarcus/bartleby/actions/workflows/ci.yml/badge.svg?branch=Development)](https://github.com/Galvarcus/bartleby/actions/workflows/ci.yml)
+
+![Bartleby Screenshot](https://raw.githubusercontent.com/Galvarcus/bartleby/main/images/bartleby-screenshot.png)
 
 For a walkthrough written for authors, see
 [Users_Guide.md](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide). To add support for another language,
