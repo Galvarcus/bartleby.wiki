@@ -28,6 +28,10 @@ follow the document under the cursor. A change in the Binder, such as
 a new or moved document, shows in the Scrivening at once. One
 Scrivening is open at a time.
 
+The word counts of Bartleby leave the title lines out. The word count of
+Vim, `g CTRL-G`, and that of vim-airline count the whole buffer, so in a
+Scrivening they count the title lines too.
+
 ---
 
-[← Outliner](/Galvarcus/bartleby/wiki/Bartleby-Outliner) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Inspector →](/Galvarcus/bartleby/wiki/Bartleby-Inspector)
+[← Outliner](/Galvarcus/bartleby/wiki/Bartleby-Outliner) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Goals and progress →](/Galvarcus/bartleby/wiki/Bartleby-Goals-and-progress)

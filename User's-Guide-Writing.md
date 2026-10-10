@@ -27,6 +27,9 @@ When you leave Focus, the window and the font return to how they were.
 `<leader>bl` turns it on or off. `<leader>bL` picks a different mode.
 See [Spotlight modes](/Galvarcus/bartleby/wiki/User%27s-Guide-Spotlight-modes).
 
+All three tools work only in the edit window. In the Binder or the
+Inspector they tell you so and change nothing.
+
 ---
 
 [← Binder](/Galvarcus/bartleby/wiki/User%27s-Guide-Binder) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Spotlight modes →](/Galvarcus/bartleby/wiki/User%27s-Guide-Spotlight-modes)

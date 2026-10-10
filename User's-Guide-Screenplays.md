@@ -14,4 +14,4 @@ See [Compile](/Galvarcus/bartleby/wiki/User%27s-Guide-Compile).
 
 ---
 
-[← Scrivenings](/Galvarcus/bartleby/wiki/User%27s-Guide-Scrivenings) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Palette and menu →](/Galvarcus/bartleby/wiki/User%27s-Guide-Palette-and-menu)
+[← Goals and progress](/Galvarcus/bartleby/wiki/User%27s-Guide-Goals-and-progress) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Palette and menu →](/Galvarcus/bartleby/wiki/User%27s-Guide-Palette-and-menu)

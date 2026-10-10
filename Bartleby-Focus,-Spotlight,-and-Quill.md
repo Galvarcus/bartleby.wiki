@@ -9,6 +9,10 @@ Three independent writing aids:
 | Spotlight | `:BartlebySpotlight` | `<leader>bl` | Dims all text except the current paragraph, or except what the selected mode keeps bright. `<leader>bL` picks the mode |
 | Quill | `:BartlebyQuill` | `<leader>bp` | Word-processor wrapping, soft or hard, detected from the document |
 
+All three work only in the edit window. In the Binder or the Inspector
+they say so and change nothing, so that a pane keeps its keys and its
+text. Spotlight can still be turned off there.
+
 ---
 
 [← Scrive list](/Galvarcus/bartleby/wiki/Bartleby-Scrive-list) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Spotlight modes →](/Galvarcus/bartleby/wiki/Bartleby-Spotlight-modes)

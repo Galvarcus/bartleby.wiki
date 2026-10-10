@@ -20,6 +20,9 @@ scene that the cursor was in, on its own.
 Scrivenings are for the folders of the Manuscript. One is open at a
 time.
 
+The word count of Vim, `g CTRL-G`, and the word count of vim-airline
+count the title lines too. The counts of Bartleby do not.
+
 ---
 
-[← Outliner](/Galvarcus/bartleby/wiki/User%27s-Guide-Outliner) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Screenplays →](/Galvarcus/bartleby/wiki/User%27s-Guide-Screenplays)
+[← Outliner](/Galvarcus/bartleby/wiki/User%27s-Guide-Outliner) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Goals and progress →](/Galvarcus/bartleby/wiki/User%27s-Guide-Goals-and-progress)

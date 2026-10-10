@@ -6,6 +6,7 @@
 | `:BartlebyOpen [name]` | Open a scrive by name. `<Tab>` completes the name. Without a name, open the last scrive |
 | `:BartlebyNewScrive {name}` | Create a scrive. Asks for its type |
 | `:BartlebyList` | List all scrives and open the selected one |
+| `:BartlebyClose[!]` | Close the scrive and all that is open of Bartleby: Focus, Spotlight, a Scrivening, the Binder, the Inspector, and the documents. It saves first and leaves an empty buffer. With `!`, throw away changes that are not saved |
 | `:BartlebyToggleBinder` | Show or hide the Binder |
 | `:BartlebyToggleInspector` | Show or hide the Inspector |
 | `:BartlebySearch` | Search the scrive into the quickfix list |
@@ -21,6 +22,8 @@
 | `:BartlebyScrivenings[!]` | Open a Scrivening of the folder of the current document. With `!`, save and close the open Scrivening |
 | `:BartlebyTidyFiles` | Move the files of the scrive, so that the folders on disk follow the Binder |
 | `:BartlebyRecover [name]` | Add documents on disk that the Binder does not list to Recovered. With a name, rebuild the Binder of a scrive that does not open |
+| `:BartlebyGoals` | Set the session goal, the daily goal, and the tracker |
+| `:BartlebyProgress` | Show the writing progress and the words of each day |
 | `:BartlebyCommands` | Open the command palette |
 | `:BartlebyMenu` | Open the command menu |
 | `:BartlebyDefine [word]` | Define the word under the cursor or `word` |

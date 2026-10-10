@@ -33,6 +33,11 @@ label color after its title. Long titles wrap.
 A confirmation question takes `y` for yes, and `n` or `<Esc>` for no.
 `<Enter>` gives the default answer, which is No for every deletion.
 
+The Binder and the Inspector are panes beside the edit window. When you
+close the edit window with `:q` and a pane is open, an empty edit window
+stays in its place, and the panes keep their widths. `:q` in the empty
+edit window closes it.
+
 ---
 
 [← Concepts](/Galvarcus/bartleby/wiki/Bartleby-Concepts) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Corkboard →](/Galvarcus/bartleby/wiki/Bartleby-Corkboard)

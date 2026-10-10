@@ -40,6 +40,11 @@ delete them. `dd` on one of them moves everything inside it to the
 Trash, after a confirmation, and keeps the empty folder. You can add,
 move, and delete everything that you create inside them.
 
+The Binder and the Inspector are panes beside the edit window. If you
+close the edit window with `:q` while a pane is open, an empty edit
+window stays in its place, and the panes keep their widths. `:q` in the
+empty edit window closes it.
+
 ---
 
 [← New scrive](/Galvarcus/bartleby/wiki/User%27s-Guide-New-scrive) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Writing →](/Galvarcus/bartleby/wiki/User%27s-Guide-Writing)

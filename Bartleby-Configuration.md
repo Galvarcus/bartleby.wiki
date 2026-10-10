@@ -15,6 +15,9 @@ default, so set only the ones you want to change.
 | `g:bartleby_snapshot_retention` | `5` | Snapshots kept per document. The oldest is deleted first |
 | `g:bartleby_autosave` | `1` | Save changed scrive documents automatically |
 | `g:bartleby_autosave_interval` | `30` | Minimum seconds between automatic saves of a document |
+| `g:bartleby_day_starts_at` | `0` | The hour, 0 to 23, at which a writing day starts |
+| `g:bartleby_statusline` | `true` | Add the writing progress to the status line when the `statusline` option is empty |
+| `g:bartleby_airline_section` | `'y'` | The section of vim-airline that shows the writing progress |
 
 **Focus**
 

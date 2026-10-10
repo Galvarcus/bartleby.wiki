@@ -5,8 +5,16 @@ Bartleby remembers, for each scrive, the open document, the cursor
 position, and which Binder folders are open. It also remembers the
 last scrive.
 
-`:BartlebyOpen` with no name restores all of this. To restore it each
-time Vim starts, add this line to your vimrc:
+`:BartlebyOpen` with no name restores all of this.
+
+`:BartlebyClose` closes the scrive and everything of Bartleby that is
+open: Focus, Spotlight, a Scrivening, the Binder, the Inspector, and the
+documents. It saves your changes first and leaves one empty buffer. If a
+change cannot be saved, the windows stay open and you are told which
+file. `:BartlebyClose!` throws away the changes that are not saved. Windows
+of files that are not in the scrive stay.
+
+To restore the session each time Vim starts, add this line to your vimrc:
 
 ```vim
 let g:bartleby_session_auto_restore = 1

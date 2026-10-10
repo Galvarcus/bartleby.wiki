@@ -14,6 +14,7 @@
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Corkboard">Corkboard</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Outliner">Outliner</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Scrivenings">Scrivenings</a></li>
+<li><a href="/Galvarcus/bartleby/wiki/Bartleby-Goals-and-progress">Goals and progress</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Inspector">Inspector</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Scrive-list">Scrive list</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Focus,-Spotlight,-and-Quill">Focus, Spotlight, and Quill</a></li>
@@ -49,6 +50,7 @@
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Corkboard">Corkboard</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Outliner">Outliner</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Scrivenings">Scrivenings</a></li>
+<li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Goals-and-progress">Goals and progress</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Screenplays">Screenplays</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Palette-and-menu">Palette and menu</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Session">Session</a></li>

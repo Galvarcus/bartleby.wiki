@@ -11,17 +11,16 @@ screenplays.
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/Galvarcus/bartleby/blob/main/LICENSE)
 
 main: 
-[![Generate Vimdoc](https://github.com/Galvarcus/bartleby/actions/workflows/vimdoc.yml/badge.svg?branch=main)](https://github.com/Galvarcus/bartleby/actions/workflows/vimdoc.yml) 
-[![Tests](https://github.com/Galvarcus/bartleby/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Galvarcus/bartleby/actions/workflows/tests.yml)
-[![Publish Wiki](https://github.com/Galvarcus/bartleby/actions/workflows/wiki.yml/badge.svg?branch=main)](https://github.com/Galvarcus/bartleby/actions/workflows/wiki.yml)
+[![CI](https://github.com/Galvarcus/bartleby/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Galvarcus/bartleby/actions/workflows/ci.yml)
 
 Development:
-[![Generate Vimdoc](https://github.com/Galvarcus/bartleby/actions/workflows/vimdoc.yml/badge.svg?branch=Development)](https://github.com/Galvarcus/bartleby/actions/workflows/vimdoc.yml) 
-[![Tests](https://github.com/Galvarcus/bartleby/actions/workflows/tests.yml/badge.svg?branch=Development)](https://github.com/Galvarcus/bartleby/actions/workflows/tests.yml)
+[![CI](https://github.com/Galvarcus/bartleby/actions/workflows/ci.yml/badge.svg?branch=Development)](https://github.com/Galvarcus/bartleby/actions/workflows/ci.yml)
 
 For a walkthrough written for authors, see
 [Users_Guide.md](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide). To add support for another language,
-see [Localization_README.md](/Galvarcus/bartleby/wiki/Localization).
+see [Localization_README.md](/Galvarcus/bartleby/wiki/Localization). For the commands,
+mappings, and keys on a few pages, see the
+[cheat sheet](https://github.com/Galvarcus/bartleby/blob/main/cheatsheet.pdf).
 
 <!-- vimdoc-ignore-end -->
 

@@ -3,14 +3,16 @@
 
 `<leader>bi` or `:BartlebyToggleInspector` opens a read-only pane with
 the current document's Title, Label, Status, Target, Keywords, and
-Synopsis. It follows the document in the editor window.
+Synopsis. It follows the document in the editor window. When writing
+goals are set, it shows them after the synopsis.
 
 | Key | Action |
 | --- | --- |
 | `e` on Label or Status | Pick a value |
 | `e` on Target or Keywords | Type a value |
 | `e` on Synopsis | Edit the synopsis. `<CR>` adds a line. `<C-s>` saves, or `<Tab>` to the Save button |
+| `e` on a goal | Edit the writing goals |
 
 ---
 
-[← Scrivenings](/Galvarcus/bartleby/wiki/Bartleby-Scrivenings) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Scrive list →](/Galvarcus/bartleby/wiki/Bartleby-Scrive-list)
+[← Goals and progress](/Galvarcus/bartleby/wiki/Bartleby-Goals-and-progress) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Scrive list →](/Galvarcus/bartleby/wiki/Bartleby-Scrive-list)
