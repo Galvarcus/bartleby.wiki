@@ -17,12 +17,12 @@ follow this layout. After you move documents in the Binder,
 that says how many move. It stops when a document has unsaved changes,
 never writes over another file, and leaves the Trash as it is.
 
-**Structural folders** - Front Matter, Manuscript, Back Matter,
-Characters, and Research. Every scrive has them, and compile uses
-them. You cannot rename, delete, or move them. `dd` on one moves its
-contents to the Trash, after a confirmation. Chapter and Part folders
-inside Manuscript are also structural, but you can add, move, and
-delete them.
+**Structural folders** - Front Matter, Manuscript, Characters, and
+Research in every scrive, and Back Matter in a novel or a short story.
+Compile uses them. You cannot rename, delete, or move them. `dd` on one
+moves its contents to the Trash, after a confirmation. Chapter and Part
+folders inside Manuscript are also structural, but you can add, move,
+and delete them.
 
 **Trash** - the last folder of every Binder. `dd` moves an item into
 it, and its files stay on disk. In the Trash, `u` puts an item back

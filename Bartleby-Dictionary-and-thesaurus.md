@@ -25,8 +25,8 @@ suggestions.
 Results are cached in `~/.bartleby/lexicon_cache.json`, so a repeated
 lookup sends no request. The cache does not contain your keys.
 
-Each lookup needs its own key. Without the key, its mapping and its
-palette and menu entries are not created, and its command reports the
+Each lookup needs its own key. Without the key, its palette and menu
+entries are not created, and its mapping and its command report the
 missing setting. Set the keys before Bartleby loads, or use the
 `$BARTLEBY_MW_DICTIONARY_KEY` and `$BARTLEBY_MW_THESAURUS_KEY`
 environment variables to keep them out of a shared vimrc.

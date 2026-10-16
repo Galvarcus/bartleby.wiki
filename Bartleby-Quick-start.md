@@ -8,8 +8,11 @@
 Bartleby asks for the scrive type: novel, novel with parts, short
 story, or screenplay. It creates the scrive under
 `g:bartleby_binder_root` and opens the Binder with a starter tree:
-Front Matter, Manuscript with a first chapter and scene, Back Matter,
-Characters, and Research.
+Front Matter, Manuscript, Back Matter, Characters, and Research. In a
+novel, Manuscript holds a first chapter and scene, inside a first part
+for a novel with parts. In a short story, it holds one document, Draft.
+A screenplay has no Back Matter, and its Manuscript folder is named
+Screenplay and holds a first scene.
 
 In the Binder:
 

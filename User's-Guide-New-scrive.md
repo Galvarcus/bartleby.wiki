@@ -17,8 +17,10 @@ Bartleby asks for the type:
 | Screenplay | A script in the Fountain format. See [Screenplays](/Galvarcus/bartleby/wiki/User%27s-Guide-Screenplays) |
 
 Bartleby then opens the Binder with a starter tree: Front Matter,
-Manuscript with a first chapter and scene, Back Matter, Characters,
-and Research.
+Manuscript, Back Matter, Characters, and Research. In a novel,
+Manuscript holds a first chapter and scene. A short story has one
+document, Draft, in Manuscript. A screenplay has no Back Matter, and
+its Manuscript folder is named Screenplay.
 
 To open a scrive later:
 
