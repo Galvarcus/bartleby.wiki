@@ -6,12 +6,14 @@
   logging utility that Bartleby uses. Install it the same way as
   Bartleby.
 - **Compile** needs [Pandoc](https://pandoc.org) 3.x and a LaTeX
-  distribution with `pdflatex`, `xelatex`, `microtype`, and the
-  [sffms](https://ctan.org/pkg/sffms) class. A Book in a language
+  distribution with `pdflatex`, `xelatex`, `microtype`, `ulem`,<sup>[2](#footnotes)</sup>
+  and the [sffms](https://ctan.org/pkg/sffms) class. A Book in a language
   other than English also needs the LaTeX support for that language,
   such as `texlive-lang-german`. Without it, words such as Contents
   stay English. Screenplays need
   [screenplain](https://github.com/vilcans/screenplain) instead.
+  Before a PDF, Bartleby checks that TeX has the engine and every
+  class and package, and names any that is missing.
 - **Dictionary and thesaurus** need `curl` and your own free
   [Merriam-Webster API keys](https://dictionaryapi.com), one for the
   Collegiate Dictionary and one for the Collegiate Thesaurus.
@@ -29,6 +31,15 @@ the only features with other requirements.
    not recognized`. Some Linux distributions still package Vim 9.1.
    Run `vim --version` to check. Bartleby does not support Vim 8 or
    Neovim.
+2. The sffms class loads `ulem`, so a Manuscript needs it. Full
+   TeX Live and MacTeX include it, but some Linux distributions ship it
+   in a package of its own: `texlive-plain-generic` on Debian and
+   Ubuntu, `texlive-plaingeneric` on Arch, and `texlive-ulem` on
+   Fedora. With BasicTeX, run `sudo tlmgr install ulem`. Package names
+   change between releases, so to check: `kpsewhich ulem.sty` prints
+   its path when it is installed. To find the package that has it, use
+   `apt-file search ulem.sty`, `dnf provides 'tex(ulem.sty)'`, or
+   `pacman -F ulem.sty`.
 
 ---
 

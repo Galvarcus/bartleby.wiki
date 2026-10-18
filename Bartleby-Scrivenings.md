@@ -34,4 +34,4 @@ Scrivening they count the title lines too.
 
 ---
 
-[← Outliner](/Galvarcus/bartleby/wiki/Bartleby-Outliner) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Goals and progress →](/Galvarcus/bartleby/wiki/Bartleby-Goals-and-progress)
+[← Outliner](/Galvarcus/bartleby/wiki/Bartleby-Outliner) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Links →](/Galvarcus/bartleby/wiki/Bartleby-Links)

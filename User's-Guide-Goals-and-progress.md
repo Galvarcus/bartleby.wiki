@@ -20,4 +20,4 @@ for the day before.
 
 ---
 
-[← Scrivenings](/Galvarcus/bartleby/wiki/User%27s-Guide-Scrivenings) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Screenplays →](/Galvarcus/bartleby/wiki/User%27s-Guide-Screenplays)
+[← Templates for new documents](/Galvarcus/bartleby/wiki/User%27s-Guide-Templates-for-new-documents) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Screenplays →](/Galvarcus/bartleby/wiki/User%27s-Guide-Screenplays)

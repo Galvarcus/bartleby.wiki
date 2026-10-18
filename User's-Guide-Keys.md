@@ -14,6 +14,8 @@ These keys work in any document:
 | `<leader>bt` | Synonyms for the word under the cursor |
 | `<leader>b<Space>` | Command palette |
 | `<leader>bm` | Command menu |
+| `gf` | Open the document of the link under the cursor |
+| `<leader>b<Bar>` | Insert a table, or reshape the one under the cursor |
 
 The keys for the Binder, Corkboard, Outliner, Inspector, synonym list,
 and scrive list are in their own sections.

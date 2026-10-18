@@ -13,6 +13,8 @@
 | `:BartlebyFocus[!] [dim]` | Toggle Focus. `!` turns it off |
 | `:BartlebySpotlight[!] [mode or coefficient]` | Toggle Spotlight. `!` turns it off |
 | `:BartlebyQuill [detect, off, hard, soft, or toggle]` | Set the Quill wrap mode |
+| `:BartlebyTable` | Insert a table, or reshape the one under the cursor |
+| `:BartlebyTableFormat` | Line up the table under the cursor |
 | `:BartlebySnapshot` | Take a snapshot of the current document |
 | `:BartlebySnapshots` | View or restore snapshots of the current document |
 | `:BartlebyProfile` | Edit your author profile |

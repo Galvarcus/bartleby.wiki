@@ -25,4 +25,4 @@ count the title lines too. The counts of Bartleby do not.
 
 ---
 
-[← Outliner](/Galvarcus/bartleby/wiki/User%27s-Guide-Outliner) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Goals and progress →](/Galvarcus/bartleby/wiki/User%27s-Guide-Goals-and-progress)
+[← Outliner](/Galvarcus/bartleby/wiki/User%27s-Guide-Outliner) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Links →](/Galvarcus/bartleby/wiki/User%27s-Guide-Links)

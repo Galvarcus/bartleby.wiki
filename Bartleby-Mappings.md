@@ -12,6 +12,8 @@
 | `<leader>bm` | `<Plug>(BartlebyMenu)` | Open the command menu |
 | `<leader>bd` | `<Plug>(BartlebyDefine)` | Define the word under the cursor or the Visual selection |
 | `<leader>bt` | `<Plug>(BartlebyThesaurus)` | Thesaurus for the word under the cursor or the Visual selection |
+| `gf` | `<Plug>(BartlebyFollowLink)` | Open the document of the link under the cursor, or what `gf` does without Bartleby |
+| `<leader>b<Bar>` | `<Plug>(BartlebyTable)` | Insert a table, or reshape the one under the cursor |
 
 To use other keys, map a `<Plug>` name in your vimrc, as in
 `nmap <F5> <Plug>(BartlebyInspector)`. Bartleby then leaves that

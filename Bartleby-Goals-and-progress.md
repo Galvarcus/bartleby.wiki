@@ -31,4 +31,4 @@ of the last 30 days. `e` edits the goals, and `q` closes it.
 
 ---
 
-[← Scrivenings](/Galvarcus/bartleby/wiki/Bartleby-Scrivenings) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Inspector →](/Galvarcus/bartleby/wiki/Bartleby-Inspector)
+[← Document templates](/Galvarcus/bartleby/wiki/Bartleby-Document-templates) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Inspector →](/Galvarcus/bartleby/wiki/Bartleby-Inspector)
