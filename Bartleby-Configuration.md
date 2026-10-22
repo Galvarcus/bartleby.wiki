@@ -16,7 +16,7 @@ default, so set only the ones you want to change.
 | `g:bartleby_autosave` | `1` | Save changed scrive documents automatically |
 | `g:bartleby_autosave_interval` | `30` | Minimum seconds between automatic saves of a document |
 | `g:bartleby_day_starts_at` | `0` | The hour, 0 to 23, at which a writing day starts |
-| `g:bartleby_statusline` | `true` | Add the writing progress to the status line when the `statusline` option is empty |
+| `g:bartleby_statusline` | `true` | Add the writing progress to the status line when a scrive opens and the `statusline` option is empty |
 | `g:bartleby_airline_section` | `'y'` | The section of vim-airline that shows the writing progress |
 | `g:bartleby_no_mappings` | `false` | Map none of the default keys. The `<Plug>` mappings stay, for keys of your own |
 | `g:bartleby_doc_templates_dir` | `''` | A folder of your own templates for new documents, see Document templates |

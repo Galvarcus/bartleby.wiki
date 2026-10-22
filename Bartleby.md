@@ -23,7 +23,8 @@ For a walkthrough written for authors, see
 [Users_Guide.md](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide). To add support for another language,
 see [Localization_README.md](/Galvarcus/bartleby/wiki/Localization). For the commands,
 mappings, and keys on a few pages, see the
-[cheat sheet](https://github.com/Galvarcus/bartleby/blob/main/cheatsheet.pdf).
+[cheat sheet](https://github.com/Galvarcus/bartleby/blob/main/cheatsheet.pdf). For how AI assistants took part in the
+project, see [AI_Disclosure.md](https://github.com/Galvarcus/bartleby/blob/main/AI_Disclosure.md).
 
 <!-- vimdoc-ignore-end -->
 
