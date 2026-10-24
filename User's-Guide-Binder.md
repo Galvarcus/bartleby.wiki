@@ -14,6 +14,7 @@ Move with the arrow keys or `j` and `k`. Then:
 | `<Tab>` | Open or close the folder |
 | `a` | Add a document |
 | `A` | Add a folder. You can choose Chapter, Part, or a plain folder, depending on the scrive type |
+| `i` | Import a file or folder into the scrive, next to the item under the cursor |
 | `r` | Rename |
 | `dd` | Move to the Trash. In the Trash, delete for good, after a confirmation |
 | `u` | In the Trash, put the item back where it was |
@@ -48,4 +49,4 @@ empty edit window closes it.
 
 ---
 
-[← New scrive](/Galvarcus/bartleby/wiki/User%27s-Guide-New-scrive) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Writing →](/Galvarcus/bartleby/wiki/User%27s-Guide-Writing)
+[← Import](/Galvarcus/bartleby/wiki/User%27s-Guide-Import) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Writing →](/Galvarcus/bartleby/wiki/User%27s-Guide-Writing)

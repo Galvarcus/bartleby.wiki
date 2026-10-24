@@ -25,4 +25,4 @@ recovers every other document.
 
 ---
 
-[← Palette and menu](/Galvarcus/bartleby/wiki/Bartleby-Palette-and-menu) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Auto-save →](/Galvarcus/bartleby/wiki/Bartleby-Auto-save)
+[← Import](/Galvarcus/bartleby/wiki/Bartleby-Import) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Auto-save →](/Galvarcus/bartleby/wiki/Bartleby-Auto-save)

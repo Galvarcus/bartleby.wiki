@@ -25,6 +25,11 @@
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Consoles-with-8-or-16-colors">Consoles with 8 or 16 colors</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Fountain">Fountain</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Palette-and-menu">Palette and menu</a></li>
+<li><details open><summary><a href="/Galvarcus/bartleby/wiki/Bartleby-Import">Import</a></summary>
+<ul>
+<li><a href="/Galvarcus/bartleby/wiki/Bartleby-Import#a-project-of-another-application">A project of another application</a></li>
+</ul>
+</details></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Session,-snapshots,-and-search">Session, snapshots, and search</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Auto-save">Auto-save</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/Bartleby-Dictionary-and-thesaurus">Dictionary and thesaurus</a></li>
@@ -43,6 +48,12 @@
 <ul>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Vim-modes">Vim modes</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-New-scrive">New scrive</a></li>
+<li><details open><summary><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Import">Import</a></summary>
+<ul>
+<li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Import#a-project-you-exported-from-another-application">A project you exported from another application</a></li>
+<li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Import#a-new-scrive-from-your-old-work">A new scrive from your old work</a></li>
+</ul>
+</details></li>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Binder">Binder</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Writing">Writing</a></li>
 <li><a href="/Galvarcus/bartleby/wiki/User%27s-Guide-Spotlight-modes">Spotlight modes</a></li>

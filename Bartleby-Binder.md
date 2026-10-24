@@ -12,6 +12,7 @@ label color after its title. Long titles wrap.
 | `<Tab>` | Expand or collapse the folder |
 | `a` | Add a document |
 | `A` | Add a folder: Chapter or Part where the scrive type allows |
+| `i` | Import a file or folder into the scrive, next to the item |
 | `dd` | Move the item to the Trash. On a structural folder, move its contents there, after a confirmation. In the Trash, delete for good, after a confirmation |
 | `u` | Restore the item from the Trash to where it was |
 | `r` | Rename the item |

@@ -33,4 +33,4 @@ To open a scrive later:
 
 ---
 
-[← Vim modes](/Galvarcus/bartleby/wiki/User%27s-Guide-Vim-modes) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Binder →](/Galvarcus/bartleby/wiki/User%27s-Guide-Binder)
+[← Vim modes](/Galvarcus/bartleby/wiki/User%27s-Guide-Vim-modes) · [Bartleby User's Guide](/Galvarcus/bartleby/wiki/Bartleby-User%27s-Guide) · [Import →](/Galvarcus/bartleby/wiki/User%27s-Guide-Import)

@@ -7,4 +7,4 @@ commands in groups: Scrive, Binder, View, Document, and Project.
 
 ---
 
-[← Fountain](/Galvarcus/bartleby/wiki/Bartleby-Fountain) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Session, snapshots, and search →](/Galvarcus/bartleby/wiki/Bartleby-Session,-snapshots,-and-search)
+[← Fountain](/Galvarcus/bartleby/wiki/Bartleby-Fountain) · [Bartleby](/Galvarcus/bartleby/wiki/Bartleby) · [Import →](/Galvarcus/bartleby/wiki/Bartleby-Import)
