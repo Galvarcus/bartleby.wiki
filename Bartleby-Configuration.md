@@ -20,6 +20,8 @@ default, so set only the ones you want to change.
 | `g:bartleby_airline_section` | `'y'` | The section of vim-airline that shows the writing progress |
 | `g:bartleby_no_mappings` | `false` | Map none of the default keys. The `<Plug>` mappings stay, for keys of your own |
 | `g:bartleby_doc_templates_dir` | `''` | A folder of your own templates for new documents, see Document templates |
+| `g:bartleby_link_complete` | `true` | Offer the document titles after `[[` in Insert mode |
+| `g:bartleby_link_highlight` | `true` | Highlight links, and broken links differently |
 | `g:bartleby_table_autoformat` | `true` | Line up a table when you leave insert mode in it |
 
 **Focus**
