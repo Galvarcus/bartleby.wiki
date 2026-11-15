@@ -82,7 +82,6 @@ default, so set only the ones you want to change.
 | `g:bartleby_compile_standalone` | `1` | Pass `--standalone` to Pandoc |
 | `g:bartleby_compile_manuscript_font` | `'Courier New'` | Manuscript font. sffms uses Courier or not Courier |
 | `g:bartleby_compile_book_font` | `'Georgia'` | Book font |
-| `g:bartleby_compile_screenplay_font` | `'Courier Prime'` | Screenplay font |
 | `g:bartleby_compile_manuscript_double_spaced` | `1` | Line spacing of new Manuscript targets |
 | `g:bartleby_compile_indent_paragraphs` | `1` | Indent Book paragraphs instead of spacing them |
 | `g:bartleby_compile_book_chapter_style` | `'numeral'` | Book chapter numbers: `numeral` or `spelled` |
